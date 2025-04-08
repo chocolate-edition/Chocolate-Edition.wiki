@@ -1,0 +1,1 @@
+The NPCs are currently used for bounties and contracts in the quest book, however I plan for them to be used for a lot more like locating structures and well using dialogue to discover things.
