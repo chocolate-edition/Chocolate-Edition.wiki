@@ -533,7 +533,7 @@ Hazy static gargling gradually turns back into a voice in a black screen
 *the Entity is striken by a massive pulse upon touching the cube, which infuses every orifice in his body with pulsating twin energy veins. He levitates lifelessy for a few moments before dropping to the ground. Seemingly controlled by the energy, he twitches and contorts until his body flips over onto his stomach, and crawls forward back through the rift. Once he comes out of the rift, the energy goes dark and his body stops moving, laid in the dirt. Chaos, detecting no life force, swoops in to take his soul now that the pact is void- when the Entity’s body implodes with energy. From the ceiling, dark essence rains down from above and begins to form the Wither Storm, grabbing both of them to fuse together. Bursting at the seams, the new amalgamation expands rapidly, forming new limbs and reaching out with new tentacles until…
  
  
-everything freezes. After a moment, the Time… starts to reverse. The tentacles shrink, the limbs retract, the dark essence goes back in the sky, and the reversal of Time accelerates until it starts flashing backward to prior events- the fight with Chaos, the decision, the rebellion, all before-
+everything freezes. After a moment, the Time… starts to reverse. The tentacles shrink, the limbs retract, the dark essence goes back where it came from, and the reversal of Time accelerates until it starts flashing backward to prior events- the fight with Chaos, the decision, the rebellion, all before-
  
 *The Player reaches out to the boy in the grass. The memory seemingly has stopped. The wind blows quietly in the field, but it is all that can be heard. Until he talks in an outburst of emotions.*
 
