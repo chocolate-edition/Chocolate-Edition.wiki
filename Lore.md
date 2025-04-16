@@ -286,7 +286,7 @@ The middle head asks a question.*
 
 Inside the gate is a portal frame containing many different colored eyes of ender.  The roots turn the frame from a grey metal material into a yellow-ish rock. Once fully converted, the portal activates.*
  
-*Time resumes, but altered. Instantly, the portals energy bursts out. Like a fluid, the void inside fluctuates and starts to suck everything in as if a seal was opened in the vacuum of space. Parts of the structure are ripped out, people are sent flying, artillery is torn apart, and the Wither Storm immediately tries to retreat. It retracts its tentacles and crashes through the ceiling when a massive cave in occurs. Too much matter to absorb all at once, it gets crushed and falls back the portal, where every last bit of Wither matter is broken apart and sucked up together.*
+*Time resumes, but altered. Instantly, the portals energy bursts out. Like a fluid, the void inside fluctuates and starts to suck everything in as if a seal was opened in the vacuum of space. Parts of the structure are ripped out, people are sent flying, artillery is torn apart, and the Wither Storm immediately tries to retreat. It retracts its tentacles and crashes through the ceiling when a massive cave in occurs. Too much matter to absorb all at once, it gets crushed and falls back into the portal, where every last bit of Wither matter is broken apart and sucked up together.*
  
 *On the other side of the now crumbling room, the human from before who was told to activate the gate is lying crushed under a ruined pillar. He manages to break off a chunk and free himself, limp to the last artillery, aim it at the portal, and blow it up with him. All goes white. Then, a roar*
  
