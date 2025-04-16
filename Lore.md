@@ -17,7 +17,7 @@
  
 *another soldier approaches*
  
-Soldier **2:** Sir, the Storm is approaching the Stronghold. Should I ready the artillery?
+**Soldier 2:** Sir, the Storm is approaching the Stronghold. Should I ready the artillery?
  
 **Leader:** Hold off for now, soldier. We don’t want to tip our hand.
  
