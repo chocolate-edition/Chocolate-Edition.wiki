@@ -163,7 +163,7 @@ The middle head asks a question.*
  
  *The amulet glows bright, stopping the dead in place, before bringing them back to their senses. The light bursting out of Chaos goes dark, and the beasts start charging towards it. No longer in control, Chaos disintegrates them all with a thought..
  
-**Entity:** See? They really posed a threat to us. If I didn't have this, you'd have damned my soul to the this hellscape with the rest of them. And once you lost them, you stopped them so they wouldn't kill you. You need this control as much as I do. So, give it to me.
+**Entity:** See? They really posed a threat to us. If I didn't have this, you'd have damned my soul to this hellscape with the rest of them. And once you lost them, you stopped them so they wouldn't kill you. You need this control as much as I do. So, give it to me.
  
  *Chaos starts laughing quietly, then louder.
  
