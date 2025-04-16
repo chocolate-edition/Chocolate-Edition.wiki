@@ -184,7 +184,7 @@ The middle head asks a question.*
 
  *the Entity pauses, then steps forward, before being interrupted..
  
-**Chaos:** Before you accept, I must emphasize that your goal will be accomplished at all costs.  Anyone, innocent or guilty, caught in the storm, will not be spared. The magnitude of your wish will determine the scale of your efforts. 
+**Chaos:** Before you accept, I must emphasize that your goal will be accomplished at all costs.  Anyone, innocent or guilty, caught in the storm, will not be spared. The magnitude of your wish will determine the scale of your burden. 
  
  *the gemstone fuses into a portal, a rift swirling with psychedelic colors and geometrically impossible dimensions. With one last look at his spear, the Entity flips it over and stabs it into the ground. He drops the amulet into the fire, and looks back up at Chaos..
  
