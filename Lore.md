@@ -67,6 +67,8 @@ It was almost as if it had vanished from time.
 
 *vision ends*
 
+*however, you remember something...*
+
 Quest **unlocked:** Seek the Eyes to find the Truth. 
 
 
