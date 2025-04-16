@@ -260,6 +260,9 @@ The middle head asks a question.*
  
 **Entity:**  …uh, ok I guess. Thanks.
 
+*The entity looks through the window longingly. He sees the fire in the distance and burns it into his eyes. He whispers to himself, "I will do good."*
+
+
 *vision ends*
 
 
