@@ -232,7 +232,7 @@ The middle head asks a question.*
  
 **Mentor:** Really? You look like a person, but lizard-y.
  
-**Boy:** I walk on two legs but I’m a dragon, see?
+**Entity:** I walk on two legs but I’m a dragon, see?
  
 *he points to his tiny tail stub. The lady raises her eyebrow and chuckles.*
  
