@@ -1,5 +1,5 @@
-
-
+# Overarching Lore
+**This will be the overarching story told for the pack! I have put so, so much thought into it you have no idea. Two years of worldbuilding went into making this. The story is told non-chronologically, with the actual order of events going vision 3, then 1, then 2, then 0/4, then 5(but 5 fills in some gaps). The reason it's told this way is to be as hooking as possible and reveal things in the most interesting way imo. The start hooks you, the follow up pipes down for some character development and context, 2 does the event that birthed the storm, revealing the entity is the storm, 3 goes more into moral greyness(and a lot more metaphorical stuff), 4 explains the start cliffhanger and 5 fills in all the gaps and concludes your final goal. I wanted the moral choice the entity made to be the central part of the story throughout, and when i couldn't figure out what the right answer was(if he shouldve wiped out the empires or let oppression cycle keep happening), I realized the real answer was to never make it so people have to make that choice in the first place. Since this is Choc, you can do that. However, you can also do that in the real world too:by being the end to the cycle of violence and finally realizing your dream of building over tearing down. I also incorporated the End poem, the "two gods" are the Nexus. Also, everything's kinda the Nexus. Have fun deciphering that!**
 
 
 
