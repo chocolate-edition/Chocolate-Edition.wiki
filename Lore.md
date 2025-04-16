@@ -278,7 +278,9 @@ The middle head asks a question.*
 
 *Cannons start shooting strange looking tnt straight at the tentacles, bursting some bits off but not stopping the creature from advancing into the structure fully. With some limbs slightly stuck in the earth, the creature writhes and breaks in through heavy fire and explosions to reveal its massive gaping jaws. It starts to roar, shooting out pulsing infected viscera throughout the room, and lighting up one eye. All of a sudden, everything stops. *
 
-*Frozen in place are the Wither Storm, the people, the objects, everything in the scene. Except one **thing:**  an Eye of Ender plastered in the middle of a wall.*
+*Frozen in place are the Wither Storm, the people, the objects, everything in the scene.*
+
+*Everything, except one **thing:**  an Eye of Ender plastered in the middle of a wall.*
  
 *The Eye glows, almost entrancingly so. It looks straight at you, as if you were there. It blinks. You’ve never seen one do that before. It looks towards the Storm, seemingly through it, as if it had a soul. Void like roots of strange glowing energy start to spread from the Eye onto the walls, and as they grow, they grow towards a gate in the middle of the room. 
 
