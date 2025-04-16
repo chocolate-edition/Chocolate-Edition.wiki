@@ -287,9 +287,9 @@ Inside the gate is a portal frame containing many different colored eyes of ende
  
 **Entity:** GROOOOOOAAAARRRRR
  
-*as the flash fades, the Wither Storm is shown falling in space, its pieces decaying off into flakes, and then ash, and then nothing. As it falls, degenerating from the outside in, a gargantuan dragon silhouette descends upon it. It burns away the exterior to reveal a dark mass of soul energy at the core. In your mind, you hear the words*
-** 
-???:** “I will restore you.”
+*as the flash fades, the Wither Storm is shown falling in space, its pieces decaying off into flakes, and then ash, and then nothing. As it falls, degenerating from the outside in, a gargantuan dragon silhouette descends upon it. It burns away the exterior to reveal a dark mass of soul energy at the core. In your mind, you hear the words,*
+
+**???:** “I will restore you.”
  
 
 *The vision starts to glitch out.*
