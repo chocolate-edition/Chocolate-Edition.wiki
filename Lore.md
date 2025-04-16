@@ -1,49 +1,46 @@
 
-
-
-
 # Vision 0 (Eye of Ender)
 
 *a vision enters your mind, like a core memory finally being unlocked*
  
 *it opens upon a massive stone arch room with no daylight, seemingly buried deep underground, with many bustling soldiers of many species moving around objects and hurrying to other areas. Two humans, one leader and one soldier, stand near a strange portal. *
  
-Soldier:I don’t see how this could possibly work. From my perspective, we just brought together all our strongest allies, built multiple strongholds, invested all our resources into artillery and bioweapons, all as a distraction??
+**Soldier:**I don’t see how this could possibly work. From my perspective, we just brought together all our strongest allies, built multiple strongholds, invested all our resources into artillery and bioweapons, all as a distraction??
  
-Leader:Ergh- Look, this has been going on for years. Nearly everywhere has some sort of infection spreading. We finally have something- something that’ll take that thing and put it as far away from our realms as possible. Now- your job as a soldier is to follow orders. Without order, we become the kind of chaos that started all of this. 
+**Leader:**Ergh- Look, this has been going on for years. Nearly everywhere has some sort of infection spreading. We finally have something- something that’ll take that thing and put it as far away from our realms as possible. Now- your job as a soldier is to follow orders. Without order, we become the kind of chaos that started all of this. 
  
 *another soldier approaches*
  
-Soldier 2:Sir, the Storm is approaching the Stronghold. Should I ready the artillery?
+Soldier **2:**Sir, the Storm is approaching the Stronghold. Should I ready the artillery?
  
-Leader:Hold off for now, soldier. We don’t want to tip our hand.
+**Leader:**Hold off for now, soldier. We don’t want to tip our hand.
  
-Soldier:And you’re absolutely sure this will work?
+**Soldier:**And you’re absolutely sure this will work?
  
-Leader:With the combined power of entire civilizations? Hmm. No. But it’s all we have. The Eyes have to be the key. 
+**Leader:**With the combined power of entire civilizations? Hmm. No. But it’s all we have. The Eyes have to be the key. 
  
-Soldier:Sir, we can still retreat. It is possible we could call in more forces, ally with more powerful beings to try to stop this-
+**Soldier:**Sir, we can still retreat. It is possible we could call in more forces, ally with more powerful beings to try to stop this-
  
-Leader:I said NO. The Kobolts, the Deeplings, hell even the Valkyries have fallen for god sake. If literal heaven is in disarray, after maintaining order for millenia, it’s up to us humans. This ends here at least with enough experimental explosives to take out seven armies. Even that thing’s flesh can’t survive it. 
+**Leader:**I said NO. The Kobolts, the Deeplings, hell even the Valkyries have fallen for god sake. If literal heaven is in disarray, after maintaining order for millenia, it’s up to us humans. This ends here at least with enough experimental explosives to take out seven armies. Even that thing’s flesh can’t survive it. 
 
-Soldier:I understand, sir.
+**Soldier:**I understand, sir.
  
-Leader:And one last thing, Soldier.
+**Leader:**And one last thing, Soldier.
  
-Soldier:Yes, sir?
+**Soldier:**Yes, sir?
  
-Leader:Activate the gate.
+**Leader:**Activate the gate.
  
-Soldier:What? Are you sure? But it’s still unstable! It could cause a rupture-
+**Soldier:**What? Are you sure? But it’s still unstable! It could cause a rupture-
  
 *you hear a deep rumbling followed by a massive explosion breaking through the walls. A cave in collapses part of the roof crushing much of the balcony and support. A massive dark tentacle lashes out and grabs a person, and then another, and another in the blink of an eye.
 
-A gargantuan amalgamation of cthonic wither energy infused with the power to suck reality into itself appears:
+A gargantuan amalgamation of cthonic wither energy infused with the power to suck reality into itself **appears:**
 
 the Wither Storm. 
 *
  
-Leader:DO IT. NOW FIRE!
+**Leader:**DO IT. NOW FIRE!
  
 *Cannons start shooting strange looking tnt straight at the tentacles, bursting some bits off but not stopping the creature from advancing into the structure fully. With some limbs slightly stuck in the earth, the creature writhes and breaks in through heavy fire and explosions to reveal its massive gaping jaws. It starts to roar, shooting out pulsing infected viscera throughout the room, and lights up one eye that sends out a piercing beam of pure energy, destroying the walls and causing the structure to collapse in on itself. *
 
@@ -56,7 +53,7 @@ It was almost as if it had vanished from time.
 
 *vision ends*
 
-Quest unlocked:Seek the Eyes to find the Truth. 
+Quest **unlocked:**Seek the Eyes to find the Truth. 
 
 
 
@@ -65,57 +62,57 @@ Quest unlocked:Seek the Eyes to find the Truth.
  
  *Through a vision, you see a table with an Eye of Ender on it in a small room with a few seemingly important people talking solemnly. They are all blurred as if this was a struggling recollection of a memory. A hazy black entity you can barely make out speaks up. It’s… unlike any entity you’ve ever Seen before.  
  
-Entity: It's been quite a ride, my comrades. But the invading forces in our territories have retreated. When we strike, make sure we aim for the head first. No more innocent lives lost.
+**Entity:** It's been quite a ride, my comrades. But the invading forces in our territories have retreated. When we strike, make sure we aim for the head first. No more innocent lives lost.
  
 Now, I'm not sure myself if this is a good idea. I don't have a clue if this will work other than for our element of surprise. But I don't think any of us would want to go down without a fight. Every single soldier on our side would rather die standing than live kneeling. I will propose this plan to everyone tomorrow, and together, we will make those parasites who call themselves kings fall.
  
  *The table erupts in applause. All but the entity and one other stranger leave the table. Then befalls a silence while the entity cleans up, only broken by a question..
 
-Stranger:You know I See you, right? 
+**Stranger:**You know I See you, right? 
  
-Entity: ..What? 
+**Entity:** ..What? 
 
 All of a sudden, the eye awakens. Time freezes. It starts to look at you, and shoots out writhing tentacles into your mind, implanting memories from someone else. 
 
 **You see flashing images of massive empires ruling with an insatiable lust for power, their reach taking all the land for subjugation. Scenes of war and colonization in all the realms fly through your head. Flags being planted on large battlegrounds, armies storming out of giant palaces, ransacked villages burned to the ground. Generations of people fighting, fleeing, trying to survive are experienced in a second. The eye has somehow witnessed it all. **
 
-Then, the eye retracts its tentacles. Before you can process what just happened, the vision continues:
+Then, the eye retracts its tentacles. Before you can process what just happened, the vision **continues:**
 
 
  
-Stranger:I see what you are. I know your type, desperate and out of fight. You were probably thrust into this as a child, afraid. Survived by luck. You make a big speech, get your guys all excited, and look on from afar while you send them to their deaths. You're used to this, aren't you?
+**Stranger:**I see what you are. I know your type, desperate and out of fight. You were probably thrust into this as a child, afraid. Survived by luck. You make a big speech, get your guys all excited, and look on from afar while you send them to their deaths. You're used to this, aren't you?
 
-Entity:Hey, I’m not interested in a fight. take it somewhere else Mr. Know it all. 
+**Entity:**Hey, I’m not interested in a fight. take it somewhere else Mr. Know it all. 
  
-Stranger:Thanks, I do. And I’m not here for a fight. The king asked me to spy on you, but I declined since I don't really need to. You lost the second you entered this skirmish.
+**Stranger:**Thanks, I do. And I’m not here for a fight. The king asked me to spy on you, but I declined since I don't really need to. You lost the second you entered this skirmish.
 
-Entity:Oh, so that's why you think you know me so well. You work for those who hate me.
+**Entity:**Oh, so that's why you think you know me so well. You work for those who hate me.
  
-Stranger:No, I'll work for any side. My seeing you has everything to do with having seen you before. Revolutionaries, poking the bear, playing the long game. You all lose when you start something bigger. You'd never get in the same room as a king's servant.
+**Stranger:**No, I'll work for any side. My seeing you has everything to do with having seen you before. Revolutionaries, poking the bear, playing the long game. You all lose when you start something bigger. You'd never get in the same room as a king's servant.
  
  
-Entity:At least we have results. We pushed those bastards back out of our territories. We just need a blow closer to home. Something that'll make em just as hopeless as their victims. 
+**Entity:**At least we have results. We pushed those bastards back out of our territories. We just need a blow closer to home. Something that'll make em just as hopeless as their victims. 
  
-Stranger:Oh, and what would that be? What little pearl of wisdom do you have for me that you aren't sharing in that plan of yours? Because the way you said you'd do things would result in a quick trip to the Nether, since your soul wouldn't be worthy of a pig.
+**Stranger:**Oh, and what would that be? What little pearl of wisdom do you have for me that you aren't sharing in that plan of yours? Because the way you said you'd do things would result in a quick trip to the Nether, since your soul wouldn't be worthy of a pig.
  
  *The entity is unfazed.*
  
-Entity:Like I'd listen to you. No, you just want me to sit down and give up. I know my sins, my burdens, and I know my power. But the violence of the rebellion could never match the violence of the status quo. I want you all to doubt my cause, only to see it rise beyond anything you could ever imagine. You can kill me, you can kill us all, but you can never kill an idea.
+**Entity:**Like I'd listen to you. No, you just want me to sit down and give up. I know my sins, my burdens, and I know my power. But the violence of the rebellion could never match the violence of the status quo. I want you all to doubt my cause, only to see it rise beyond anything you could ever imagine. You can kill me, you can kill us all, but you can never kill an idea.
  
-Stranger:Well, it sounds like you've made up your mind. A good idea is worth dying for. Noble, but ultimately stupid. My advice, take your life and run, like me. Sometimes you should be selfish.
+**Stranger:**Well, it sounds like you've made up your mind. A good idea is worth dying for. Noble, but ultimately stupid. My advice, take your life and run, like me. Sometimes you should be selfish.
 
  
 *The entity gets angry. He raises his voice.*
 
-Entity:What life? This is all anyone's got left. I just want it to end. For people to have the freedom to choose their fate. To live, fully. If I can do that I can make up for all that's done.
+**Entity:**What life? This is all anyone's got left. I just want it to end. For people to have the freedom to choose their fate. To live, fully. If I can do that I can make up for all that's done.
 
 *The stranger loosens up.*
 
-Stranger:No, kid. That's the one thing you can never do.  
+**Stranger:**No, kid. That's the one thing you can never do.  
  
  ...*the entity pauses, and looks down, before collecting himself to leave..
  
-Entity: I know my power. And I know what I can do.
+**Entity:** I know my power. And I know what I can do.
  
  
 *vision ends*
@@ -127,11 +124,11 @@ Entity: I know my power. And I know what I can do.
  
  *trampling through the soil, the hazy black entity arrives. He stands in front of the path of the beast.
  
-Entity: Hear me, Chaos.
+**Entity:** Hear me, Chaos.
  
  *a roar coming from over the hills can be heard, then massive trampling. A gargantuan boar-like monster corpse rises over the hills and charges at the entity, tearing off its flesh with each step *
  
- *mainting unflinching eye contact, he holds up a sparkling amulet, which burns away the beasts false flesh, stopping it in its tracks and revealing a floating, twitching, three-headed black husk. It illuminates each head with different fires, and constantly decays flakes of its own skin as it grows. Its bones snap into place together, held together by cthonic energy: 
+ *mainting unflinching eye contact, he holds up a sparkling amulet, which burns away the beasts false flesh, stopping it in its tracks and revealing a floating, twitching, three-headed black husk. It illuminates each head with different fires, and constantly decays flakes of its own skin as it grows. Its bones snap into place together, held together by cthonic **energy:** 
 
 
 It is Chaos, the being the Wither descends from. 
@@ -139,53 +136,53 @@ It is Chaos, the being the Wither descends from.
 The middle head asks a question.*
  
 
-Chaos:Who disturbs my rampage?
+**Chaos:**Who disturbs my rampage?
  
-Entity:My name is  [REDACTED]. I have come for your power.
+**Entity:**My name is  [REDACTED]. I have come for your power.
  
-Chaos:Interesting... do you think you can bargain with me? 
+**Chaos:**Interesting... do you think you can bargain with me? 
  
-Entity:No.
+**Entity:**No.
  
  *He takes his spear from his back and points it upright, then slams its end on the ground, smashing giant quakes all through the area. Their openings seem to emit glowing deep blue energy from which chains lash out at Chaos and try to wrap around its neck. Chaos lunges forward towards the entity with an ungodly roar, but is blocked by a near instant spear slash that seemingly disintegrates the bones it cuts through. Shocked for a split second, the beast is apprehended by the chains and brought to the ground, wheezing heavily.*
  
  *The entity slowly approaches Chaos*
  
-Entity: Your powers of soul harvesting would make me unstoppable in my realm. I could make an army out of dust, control forces effectively immortal. You could just give it to me; it's a very on-brand plan for you.
+**Entity:** Your powers of soul harvesting would make me unstoppable in my realm. I could make an army out of dust, control forces effectively immortal. You could just give it to me; it's a very on-brand plan for you.
  
 
  *Chaos's three skulls light up and burst out beams of bright light. A high pitched, deafening scream of pure terror shakes the whole valley, summoning lightning strikes to raise the dead all around them. Undead beings of all shapes and sizes materialize in the light, from mere imps to entire titans of sloth, dinosaur, minotaur. The entity holds up the amulet once again in the air.
  
-Entity:Hear me, all dead. Focus your minds. Break through your instincts.
+**Entity:**Hear me, all dead. Focus your minds. Break through your instincts.
  
  *The amulet glows bright, stopping the dead in place, before bringing them back to their senses. The light bursting out of Chaos goes dark, and the beasts start charging towards it. No longer in control, Chaos disintegrates them all with a thought..
  
-Entity:See? They really posed a threat to us. If I didn't have this, you'd have damned my soul to the this hellscape with the rest of them. And once you lost them, you stopped them so they wouldn't kill you. You need this control as much as I do. So, give it to me.
+**Entity:**See? They really posed a threat to us. If I didn't have this, you'd have damned my soul to the this hellscape with the rest of them. And once you lost them, you stopped them so they wouldn't kill you. You need this control as much as I do. So, give it to me.
  
  *Chaos starts laughing quietly, then louder.
  
-Chaos:I don't need souls. Souls need me. You need me.
+**Chaos:**I don't need souls. Souls need me. You need me.
  
 
  *Chaos breaks free from its chains with an explosion of smokey ash. The entity seems ready to attack again, however, Chaos stays in the same position. The middle head separates its jaw and breathes out a great amount of decaying soul energy, which upon clearing, reveals a big glowing white gemstone.
  
-Chaos:It seems I will bargain with you. Give me your soul in exchange for ultimate power. You've convinced me that I can't just take it.
+**Chaos:**It seems I will bargain with you. Give me your soul in exchange for ultimate power. You've convinced me that I can't just take it.
  
-Entity:What kind of ultimate power? 
+**Entity:**What kind of ultimate power? 
  
-Chaos:The kind that will accomplish whatever goal you seek, at all costs. Your power will be unfathomable. And as soon as you're finished, I take your soul.
+**Chaos:**The kind that will accomplish whatever goal you seek, at all costs. Your power will be unfathomable. And as soon as you're finished, I take your soul.
  
-Entity:How can I trust you? I mean, how will I even know it's done? 
+**Entity:**How can I trust you? I mean, how will I even know it's done? 
  
-Chaos: I cannot break a deal as a demon. I, also, want chaos. You will know what is done through me.
+**Chaos:** I cannot break a deal as a demon. I, also, want chaos. You will know what is done through me.
 
  *the Entity pauses, then steps forward, before being interrupted..
  
-Chaos:Before you accept, I must emphasize that your goal will be accomplished at all costs.  Anyone, innocent or guilty, caught in the storm, will not be spared. The magnitude of your wish will determine the scale of your efforts. 
+**Chaos:**Before you accept, I must emphasize that your goal will be accomplished at all costs.  Anyone, innocent or guilty, caught in the storm, will not be spared. The magnitude of your wish will determine the scale of your efforts. 
  
  *the gemstone fuses into a portal, a rift swirling with psychedelic colors and geometrically impossible dimensions. With one last look at his spear, the Entity flips it over and stabs it into the ground. He drops the amulet into the fire, and looks back up at Chaos..
  
-Entity:What's one more? 
+**Entity:**What's one more? 
  
  *vision ends.
 
@@ -197,65 +194,65 @@ Entity:What's one more?
 
 *you see a house disheveled and in disarray with the kitchen having scattered kitchenware all over the floor and the cabinets partly broken. In the middle is a window that shows a field outside and dark clouds. There is a massive fire in a destroyed village in the distance. The hazy black silhouette of a child is shown, blurred the same as the entity from other visions. He seems to be wounded and crying out in pain on a bed, while a mentor of some sort tends the wound. The boy looks angry and is staring past her, trying to act tough. They sit in tense silence, until she talks.*
  
-Mentor:I’m sorry, but I’m gonna have to wrap your leg now. It’s gonna sting. I’ve already given you every oral potion I could, but it’s clearly not enou-
+**Mentor:**I’m sorry, but I’m gonna have to wrap your leg now. It’s gonna sting. I’ve already given you every oral potion I could, but it’s clearly not enou-
  
-Entity:I’m gonna kill them.
+**Entity:**I’m gonna kill them.
  
-Mentor:What did you just say?
+**Mentor:**What did you just say?
  
 *without hesitation she pours something on his leg and starts to rub it in. The boy screams and starts to writhe while she holds his leg in place.*
  
-Mentor:Who told you to talk like that? Your parent?  A friend?
+**Mentor:**Who told you to talk like that? Your parent?  A friend?
  
 *through gritting teeth, he takes the wrap from her hand and starts to wrap his own bruise.*
  
-Entity: I don’t have any.
+**Entity:** I don’t have any.
  
-Mentor: So where’d you get it from? Because you’ve gotta get rid of it. If a soldier caught you saying that, he’d have your head.
+**Mentor:** So where’d you get it from? Because you’ve gotta get rid of it. If a soldier caught you saying that, he’d have your head.
  
-Entity:So I’m supposed to just let them burn everything away? I can’t be angry?
+**Entity:**So I’m supposed to just let them burn everything away? I can’t be angry?
  
-Mentor:Rebels get caught and made EXAMPLES of, which is what you’re wanting to be. They’re bad and they’ll always be bad. Everyone wants them dealt with and out of sight.
+**Mentor:**Rebels get caught and made EXAMPLES of, which is what you’re wanting to be. They’re bad and they’ll always be bad. Everyone wants them dealt with and out of sight.
  
-Entity:So I won’t be caught. And I’ll rebel for everyone, not just me! I won’t let them ignore me.
+**Entity:**So I won’t be caught. And I’ll rebel for everyone, not just me! I won’t let them ignore me.
  
-Mentor:You are a child. You’re not ready for those kinds of burdens even if you do live to carry them.
+**Mentor:**You are a child. You’re not ready for those kinds of burdens even if you do live to carry them.
  
-Entity:But I’ve seen it! With my own two Eyes! I’ve seen what they do and I’m already burdened or whatever you say. If I see more, I’d rather that than someone else see what I did.
+**Entity:**But I’ve seen it! With my own two Eyes! I’ve seen what they do and I’m already burdened or whatever you say. If I see more, I’d rather that than someone else see what I did.
  
-Mentor:You’re talking about sacrificing your own life for the next generation. You’re half the size of the bed and you’ve already given up yourself.
+**Mentor:**You’re talking about sacrificing your own life for the next generation. You’re half the size of the bed and you’ve already given up yourself.
  
-Entity:I can do it. I’m a dragon.
+**Entity:**I can do it. I’m a dragon.
  
-Mentor:Really? You look like a person, but lizard-y.
+**Mentor:**Really? You look like a person, but lizard-y.
  
-Boy:I walk on two legs but I’m a dragon, see?
+**Boy:**I walk on two legs but I’m a dragon, see?
  
 *he points to his tiny tail stub. The lady raises her eyebrow and chuckles.*
  
-Mentor:You’re unlike any dragon or person I’ve ever seen.
+**Mentor:**You’re unlike any dragon or person I’ve ever seen.
  
 *Her smile fades, and then she grows a concerned look and sighs.*
  
-Mentor:I don’t want you to rebel.
+**Mentor:**I don’t want you to rebel.
  
 *she walks over to a floorboard, which she breaks and picks up. She pulls out a dusty basket and offers it to the boy.*
  
-Mentor:But I want to see you lose, to anyone, or yourself, even less.
+**Mentor:**But I want to see you lose, to anyone, or yourself, even less.
  
 *the boy looks inside and picks up a shining amulet.*
 
-Mentor:This will give you your voice.
+**Mentor:**This will give you your voice.
  
-Entity:Huh?
+**Entity:**Huh?
  
-Mentor:You’ll be able to see through anyone or anything. It’ll reveal to you how everything works in time, and you’ll use it for good. But right now, take it, it’s yours.
+**Mentor:**You’ll be able to see through anyone or anything. It’ll reveal to you how everything works in time, and you’ll use it for good. But right now, take it, it’s yours.
  
-Entity:What?? I thought you hated me? I thought I was bad?
+**Entity:**What?? I thought you hated me? I thought I was bad?
  
-Mentor:I don’t hate you. I just want you to be good.
+**Mentor:**I don’t hate you. I just want you to be good.
  
-Entity: …uh, ok I guess. Thanks.
+**Entity:** …uh, ok I guess. Thanks.
 
 *vision ends*
 
@@ -272,7 +269,7 @@ Entity: …uh, ok I guess. Thanks.
 
 *Cannons start shooting strange looking tnt straight at the tentacles, bursting some bits off but not stopping the creature from advancing into the structure fully. With some limbs slightly stuck in the earth, the creature writhes and breaks in through heavy fire and explosions to reveal its massive gaping jaws. It starts to roar, shooting out pulsing infected viscera throughout the room, and lighting up one eye. All of a sudden, everything stops. *
 
-*Frozen in place are the Wither Storm, the people, the objects, everything in the scene. Except one thing: an Eye of Ender plastered in the middle of a wall.*
+*Frozen in place are the Wither Storm, the people, the objects, everything in the scene. Except one **thing:** an Eye of Ender plastered in the middle of a wall.*
  
 *The Eye glows, almost entrancingly so. It looks straight at you, as if you were there. It blinks. You’ve never seen one do that before. It looks towards the Storm, seemingly through it, as if it had a soul. Void like roots of strange glowing energy start to spread from the Eye onto the walls, and as they grow, they grow towards a gate in the middle of the room. 
 
@@ -282,11 +279,11 @@ Inside the gate is a portal frame containing many different colored eyes of ende
  
 *On the other side of the now crumbling room, the human from before who was told to activate the gate is lying crushed under a ruined pillar. He manages to break off a chunk and free himself, limp to the last artillery, aim it at the portal, and blow it up with him. All goes white. Then, a roar*
  
-Entity:GROOOOOOAAAARRRRR
+**Entity:**GROOOOOOAAAARRRRR
  
 *as the flash fades, the Wither Storm is shown falling in space, its pieces decaying off into flakes, and then ash, and then nothing. As it falls, degenerating from the outside in, a gargantuan dragon silhouette descends upon it. It burns away the exterior to reveal a dark mass of soul energy at the core. In your mind, you hear the words*
- 
-???:“I will restore you.”
+** 
+???:**“I will restore you.”
  
 
 *The vision starts to glitch out.*
@@ -294,7 +291,7 @@ Entity:GROOOOOOAAAARRRRR
 
 *The eye shatters.*
 
-Entity:COME FIND ME. 
+**Entity:**COME FIND ME. 
 
 
 *the world is now set in a purple haze until you defeat the dragon.*
@@ -303,7 +300,7 @@ Entity:COME FIND ME.
 
 # Entering the End Island(Go through end portal)
 
-Entity:Welcome. I’ve been expecting you.
+**Entity:**Welcome. I’ve been expecting you.
  
 I often think of how satisfied I was looking at my work- the conquerors of my time falling as I drove my spear into their hearts. My movement brought balance to empires so apathetic and systematically cruel. I had the best reason there is- to bring freedom. 
  
@@ -313,7 +310,7 @@ At first I thought it was revenge. But no, you’re quite new here. Then, I thou
  
 But now I know what it truly is.
  
-Because when I looked at you coming through the gate, looking for another realm to conquer, I realized something:
+Because when I looked at you coming through the gate, looking for another realm to conquer, I realized **something:**
  
 The work wasn’t done.
  
@@ -425,7 +422,7 @@ Wake up.
  
 *you hear a chopped up staticy voice in your mind*
  
-Entity:Why am I here…
+**Entity:**Why am I here…
  
 Wait… y o u.
 
@@ -453,19 +450,19 @@ everything freezes. After a moment, the Time… starts to reverse. The tentacles
  
 *The Player reaches out to the boy in the grass. The memory seemingly has stopped. The wind blows quietly in the field, but it is all that can be heard. Until he talks in an outburst of emotions.*
 
-Boy:Look, I don’t deserve your kindness. 
+**Boy:**Look, I don’t deserve your kindness. 
 
 *The boy looks at the Player, with every instinct in his body telling him that he should be afraid. But for some reason, he trusts the Player.*
 
-Boy:Are you saving me?? I obviously don’t deserve to be saved? I’m a monster. I took on my burden to free future generations. In doing so, I had to destroy what was. And a lot of destruction happened because of me, ok? 
+**Boy:**Are you saving me?? I obviously don’t deserve to be saved? I’m a monster. I took on my burden to free future generations. In doing so, I had to destroy what was. And a lot of destruction happened because of me, ok? 
 
 *The Player continues to reach out their hand.*
 
-Boy:Why are you trying to save me?? Why not the people dying in my wake? I’m just nothing. That situation, I could’ve tried my luck at rebelling instead. We all would’ve died, but it would have been BETTER THAN THIS. I’ve lived in torment for centuries. I’m not even myself anymore. What are you trying to save?
+**Boy:**Why are you trying to save me?? Why not the people dying in my wake? I’m just nothing. That situation, I could’ve tried my luck at rebelling instead. We all would’ve died, but it would have been BETTER THAN THIS. I’ve lived in torment for centuries. I’m not even myself anymore. What are you trying to save?
 
 *The Player points toward the burning village. The boy turns and sees the man off in the distance, on the ground and weakly laying on the side of a wall.*
 
-Boy:Huh, I never knew he was still alive. 
+**Boy:**Huh, I never knew he was still alive. 
 
 *The boy looks back, confused, but trusting enough to finally comply. Weakly, he begins to pull his arm up and reach back up to the Player, and grab their hand.*
  
@@ -488,11 +485,11 @@ Boy:Huh, I never knew he was still alive.
 **And he realizes he too is you.**
 
 
-Boy:You- you’ve talked to the Nexus?
+**Boy:**You- you’ve talked to the Nexus?
 
 *The player is confused.*
 
-Boy:The Nexus! When you defeated me and went back through the End portal, you could read their thoughts, talk to them. They’re everything you think you aren’t, everything that you create…
+**Boy:**The Nexus! When you defeated me and went back through the End portal, you could read their thoughts, talk to them. They’re everything you think you aren’t, everything that you create…
 
 The place I went. 
 
@@ -508,13 +505,13 @@ Maybe you can make it..
 
 So noone has to make that choice. 
 
-*The boy, the field, and the setting fades away. You now stare at the heart of the Storm: the Command Block. Weak, shattered, it reveals a bright glow.*
+*The boy, the field, and the setting fades away. You now stare at the heart of the **Storm:** the Command Block. Weak, shattered, it reveals a bright glow.*
 
-Man:Here. 
+**Man:**Here. 
 
 *The glow shows a rift, unstable, then molded into a Withered Nether Star.*
 
-Man:Go to the Nexus. Share your Visions. You belong there. 
+**Man:**Go to the Nexus. Share your Visions. You belong there. 
 
 In there you can change the timeline. Stop the most dangerous tyrants, beasts, and even gods. 
 
@@ -526,7 +523,7 @@ All you have to do is make it so.
 
 *The Withered Nether Star infuses an energy into you, and promptly goes in your pocket.*
 
-Man: Goodbye, Player. And thank you. 
+**Man:** Goodbye, Player. And thank you. 
 
 
 *the screen fades to white with everything crumbling into dust. The player is taken outside to witness the Wither Storm fall.*
