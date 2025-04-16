@@ -586,6 +586,8 @@ They wanted to show me their kindness.
 
 I… refused. I didn’t deserve it. I’d thrown it away when I made my choice. 
 
+*the boy pauses for a long while.*
+
 But…
 
 Maybe you can make it..
