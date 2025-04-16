@@ -589,6 +589,7 @@ everything freezes. After a moment, the Time… starts to reverse. The tentacles
 
 **And he realizes he too is you.**
 
+**He wakes up.**
 
 **Boy:** You- you’ve talked to the Nexus?
 
