@@ -126,7 +126,7 @@ Then, the eye retracts its tentacles. Before you can process what just happened,
 
 # Vision 2 (6 eyes+post wither)
  
- *A dark, endless landscape dimly lit by ghostly fire is shown. Faint cries and moans can be heard echoing through the dead air. The ground is made of souls, with skeletons and viscera of leviathans scattering the giant wastes. Thundrous crackles illuminate the immaterial biome as an unknown deeply breathing beast drags through the hills..
+ *A dark, endless landscape dimly lit by ghostly fire is shown. Faint cries and moans can be heard echoing through the dead air. The ground is made of souls, with skeletons and corpses of leviathans scattering the giant wastes. Thundrous crackles illuminate the immaterial biome as an unknown deeply breathing beast drags through the hills..
  
  *trampling through the soil, the hazy black entity arrives. He stands in front of the path of the beast.
  
