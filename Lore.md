@@ -516,7 +516,7 @@ Wake up.
 
 
 
-# Wither Storm vision(16 eyes +summon wither storm)
+# Vision 5(16 eyes +summon wither storm)
 
 (16th eye you can only get in wither storm shack after all others)
 
