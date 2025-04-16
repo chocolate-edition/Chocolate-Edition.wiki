@@ -66,7 +66,7 @@ Quest **unlocked:** Seek the Eyes to find the Truth.
 # Vision 1(3 eyes)
  
  
- *Through a vision, you see a table with an Eye of Ender on it in a small room with a few seemingly important people talking solemnly. They are all blurred as if this was a struggling recollection of a memory. A hazy black entity you can barely make out speaks up. It’s… unlike any entity you’ve ever Seen before.  
+ *Through a vision, you see a table with an Eye of Ender on it in a small room with a few seemingly important people talking solemnly. They're blurry as if this was a struggling recollection of a memory. A hazy black entity you can barely make out speaks up. It’s… unlike any entity you’ve ever Seen before.  
  
 **Entity:**  It's been quite a ride, my comrades. But the invading forces in our territories have retreated. When we strike, make sure we aim for the head first. No more innocent lives lost.
  
