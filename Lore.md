@@ -415,7 +415,9 @@ Wake up.
 
 
 
-# Wither Storm vision(16th eye you can only get in wither storm shack after all others)
+# Wither Storm vision(16 eyes +summon wither storm)
+
+(16th eye you can only get in wither storm shack after all others)
 
 *rift opens and out comes a phase 1 wither storm powering up*
  
