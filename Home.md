@@ -8,6 +8,6 @@ Click the sidebar HERE --------->
 
 # **Also, if I die, PLEASE FINISH THE NEXUS. FINISH IT SOMEONE PLEASE DO IT. IT IS MY MAGNUM OPUS AND WILL CHANGE GAMING FOREVER. HERE ARE INSTRUCTIONS:**
 
-(https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0)](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0-%E2%80%90-Nexus-Update#finish-this-if-i-die-someone-do-it)
-
+[(https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0)](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0-%E2%80%90-Nexus-Update#finish-this-if-i-die-someone-do-it)
+](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0-%E2%80%90-Nexus-Update#finish-this-if-i-die-someone-do-it)
 
