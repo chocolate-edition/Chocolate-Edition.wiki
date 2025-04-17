@@ -6,6 +6,6 @@ Welcome to the Minecraft Chocolate-Edition roadmap of future updates! I will be 
 
 Click the sidebar HERE --------->
 
-# **Also, if I die, PLEASE FINISH THE NEXUS. FINISH IT SOMEONE PLEASE DO IT. IT IS MY MAGNUM OPUS AND WILL CHANGE GAMING FOREVER. HERE ARE INSTRUCTIONS:** [> 2.0, Nexus Update](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0)
+# **Also, if I die, PLEASE FINISH THE NEXUS. FINISH IT SOMEONE PLEASE DO IT. IT IS MY MAGNUM OPUS AND WILL CHANGE GAMING FOREVER. HERE ARE INSTRUCTIONS:** [[> 2.0, Nexus Update](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0)](https://github.com/chocolate-edition/Chocolate-Edition/wiki/2.0-%E2%80%90-Nexus-Update#finish-this-if-i-die-someone-do-it)
 
 
