@@ -640,6 +640,16 @@ All you have to do is make it so.
 *in its place, a rift opens.*
 
 
+# Voice Actor Crediting!!
+Drzootsuit - Supreme Sorceror
+https://drzootsuit.newgrounds.com/ 
+
+K King - Chaos
+
+
+
+Dem - Mentor
+
 
 
 
