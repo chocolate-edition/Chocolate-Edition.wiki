@@ -640,16 +640,35 @@ All you have to do is make it so.
 *in its place, a rift opens.*
 
 
+
+# Other Lore!
+
+
+
+
+
+
 # Voice Actor Crediting!!
 Drzootsuit - Supreme Sorceror
 https://drzootsuit.newgrounds.com/ 
 
 K King - Chaos
+Just like it to my twitter, I suppose! https://www.twitter.com/itskking
+
+Zephyo - Entity
 
 
+Skark - Entity(child)
+I... will get back to you on that. For now, would you mind putting CutieKayScarlet ? Its my minecraft IGN
 
 Dem - Mentor
+Discord(and all socials): Demxnc 
+https://www.tiktok.com/@demxnc?_t=ZS-8vt3Krj4l7K&_r=1 
 
+Expoogaloo - Narrator
+You can credit me as Hutcher Thomas/Expoogaloo
+Real name and IGN
+I’m just @Expoogy55 on Twitter
 
-
-
+Birdbrain - Stranger
+I don’t really have any links to credit, it’s okay to just credit me by my discord name(bird_brain_), or my minecraft IGN MelodicBird
